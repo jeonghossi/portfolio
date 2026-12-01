@@ -11,6 +11,8 @@ const PROFILE = {
   intro:
     '한 학기 동안 바이브코딩으로 만든 것들을 모았어요. 프로젝트마다 왜 만들었는지, 어디서 막혔는지, AI와 어떻게 풀었는지를 적었습니다. 모든 데모는 지금 눌러서 써 볼 수 있어요.',
   github: 'https://github.com/jeonghossi',
+  // 첫 화면 오른쪽에 겹쳐 보일 화면 (앞에 있는 것이 맨 앞)
+  heroShots: ['images/knut.png', 'images/matching.png', 'images/chaenggim-home.png'],
 };
 
 // 여러 프로젝트에서 되풀이된 나만의 원칙 (projects 의 id 로 근거 프로젝트를 연결)
@@ -159,6 +161,7 @@ const PROJECTS = [
 
   {
     id: 'knut',
+    featured: true, // 대표 프로젝트로 크게 보이기 (하나만)
     title: '교통대 어디 갈까 — 학생 추천 맛집·꿀팁 사이트',
     emoji: '📍',
     date: '2026-10-06',
@@ -232,7 +235,7 @@ const PROJECTS = [
     tech: ['Node.js (패키지 없이)', 'Server-Sent Events', 'scrypt 비밀번호 해시', 'Ollama + EXAONE 3.5'],
     why: '매칭 앱은 결과만 보여 주고 "왜 이 사람인지"는 알려 주지 않아요. 납득할 수 있는 매칭을 만들어 보고 싶었습니다.',
     problem:
-      '절대 안 되는 조건(흡연, 종교 등)과 있으면 좋은 공통점은 무게가 달라요. 또 서버 없이도 누구나 체험할 수 있어야 했습니다.',
+      '소개팅 앱을 한 번도 써 본 적이 없어서, 실제 앱이 어떤 기준으로 사람을 골라 주는지부터 몰라 처음엔 무엇을 만들어야 할지 막막했어요. 또 절대 안 되는 조건(흡연, 종교 등)과 있으면 좋은 공통점은 무게가 달라요. 그리고 서버 없이도 누구나 체험할 수 있어야 했습니다.',
     steps: [
       {
         title: '거르기 → 점수 → 순위 → 1:1',
@@ -338,6 +341,7 @@ const PROJECTS = [
 /* ─────────── 복사용 틀 (이 아래는 화면에 안 나와요) ───────────
   {
     id: 'my-new-project',            // 영어·숫자·- 만. 주소 #my-new-project 로 바로 열림
+    // featured: true,               // 대표 프로젝트로 바꾸려면 (다른 것의 featured 는 지우기)
     title: '프로젝트 이름',
     emoji: '✨',
     date: '2027-01-01',              // 정렬용 시작일

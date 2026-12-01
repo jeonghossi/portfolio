@@ -7,39 +7,72 @@
   <meta name="description" content="한 학기 동안 AI와 함께 만든 프로젝트와, 문제를 풀어 간 과정" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="style.css?v=202612011921" />
+  <link rel="stylesheet" href="style.css?v=202612011934" />
 </head>
 <body>
-  <header class="hero wrap">
-    <p class="eyebrow" id="about"></p>
-    <h1 id="headline"></h1>
-    <p class="intro" id="intro"></p>
-    <ul class="stats" id="stats"></ul>
+  <nav class="nav">
+    <div class="wrap nav-in">
+      <a href="#top" class="brand" id="brand"></a>
+      <div class="nav-links">
+        <a href="#principles-sec">원칙</a>
+        <a href="#work">프로젝트</a>
+        <a id="nav-gh" target="_blank" rel="noopener" class="nav-gh">GitHub ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero wrap" id="top">
+    <div class="hero-text">
+      <p class="eyebrow" id="about"></p>
+      <h1 id="headline"></h1>
+      <p class="intro" id="intro"></p>
+      <div class="hero-cta">
+        <a href="#work" class="btn primary lg">프로젝트 보기 ↓</a>
+        <a href="#" class="btn lg" id="hero-featured"></a>
+      </div>
+      <ul class="stats" id="stats"></ul>
+    </div>
+    <div class="hero-shots" id="hero-shots" aria-hidden="true"></div>
   </header>
 
-  <section class="wrap" aria-labelledby="p-title">
-    <h2 class="section-title" id="p-title">프로젝트마다 되풀이된 원칙</h2>
-    <div class="principles" id="principles"></div>
+  <section class="band" id="principles-sec" aria-labelledby="p-title">
+    <div class="wrap">
+      <p class="kicker">How I work</p>
+      <h2 class="section-title" id="p-title">프로젝트마다 되풀이된 원칙</h2>
+      <div class="principles" id="principles"></div>
+    </div>
   </section>
 
-  <main class="wrap" aria-labelledby="w-title">
+  <main class="wrap" id="work" aria-labelledby="w-title">
+    <p class="kicker">Featured</p>
+    <h2 class="section-title">대표 프로젝트</h2>
+    <div id="featured"></div>
+
     <div class="work-head">
-      <h2 class="section-title" id="w-title">만든 것들</h2>
+      <div>
+        <p class="kicker">All work</p>
+        <h2 class="section-title" id="w-title">만든 것들</h2>
+      </div>
       <div class="filters" id="filters" role="group" aria-label="분류"></div>
     </div>
     <div class="grid" id="grid"></div>
   </main>
 
-  <footer class="wrap foot">
-    <span id="foot-name"></span>
-    <a id="foot-gh" target="_blank" rel="noopener">GitHub</a>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <strong id="foot-name"></strong>
+        <p>새로 만드는 것들도 계속 여기에 쌓아 갈 예정이에요.</p>
+      </div>
+      <a id="foot-gh" class="btn" target="_blank" rel="noopener">GitHub 전체 보기 ↗</a>
+    </div>
   </footer>
 
   <dialog id="detail" aria-labelledby="d-title">
     <article class="sheet" id="sheet"></article>
   </dialog>
 
-  <script src="projects.js?v=202612011921"></script>
-  <script src="app.js?v=202612011921"></script>
+  <script src="projects.js?v=202612011934"></script>
+  <script src="app.js?v=202612011934"></script>
 </body>
 </html>

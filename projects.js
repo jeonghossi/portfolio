@@ -31,7 +31,7 @@ const PRINCIPLES = [
     icon: '📱',
     title: '눌러 볼 수 있어야 끝',
     text: '서버가 없는 GitHub Pages에서도 돌아가는 "보기 전용판"을 따로 만들고, 휴대폰으로 열어 확인한 뒤에 끝냈어요.',
-    from: ['knut', 'matching', 'exams'],
+    from: ['knut', 'matching', 'balance'],
   },
   {
     icon: '🔒',
@@ -155,49 +155,6 @@ const PROJECTS = [
     ],
     learned:
       '처음엔 카카오 설정이 가장 어려웠는데, 오류 화면을 있는 그대로 AI에게 보여 주는 게 제일 빨리 푸는 방법이었어요.',
-  },
-
-  {
-    id: 'exams',
-    title: '바이브코딩 실기 — 강의실 예약 시스템',
-    emoji: '📝',
-    date: '2026-10-27',
-    period: '2026.10.27',
-    categories: ['exam'],
-    oneLine: '문제지의 규칙을 그대로 지키는 solution.py를 만들고, 그 파일을 휴대폰 웹에서 직접 돌려 보는 실기 시험',
-    cover: 'images/room.png',
-    images: [
-      { src: 'images/room.png', caption: '강의실 예약 시스템 웹페이지' },
-    ],
-    links: [
-      { label: '강의실 예약 열기', url: 'https://jeonghossi.github.io/room-booking-exam/', kind: 'demo' },
-    ],
-    tech: ['Python', 'Pyodide (브라우저에서 Python 실행)', 'GitHub Pages'],
-    why: '중간고사 실기: 문제지(PROBLEM.md)를 읽고 클래스를 완성한 뒤 웹페이지로 배포해 링크를 제출하는 시험이었어요.',
-    problem:
-      '규칙(예약은 최대 3시간, 한 사람 하루 2번까지 등) 말고도 숨은 예외가 많았어요. 그리고 웹페이지에 규칙을 따로 다시 짜면 solution.py와 결과가 달라질 위험이 있었습니다.',
-    steps: [
-      {
-        title: '숨은 예외 찾기',
-        ask: '문제지의 규칙을 번호로 정리하고 "이상한 입력"을 먼저 떠올려 달라고 요청',
-        result: '파이썬에서 True/False가 숫자로 취급되는 함정을 발견 → 따로 거름. 리스트 같은 엉뚱한 값도 오류 없이 False',
-      },
-      {
-        title: '웹과 코드가 어긋나지 않게',
-        ask: '웹에 규칙을 다시 쓰지 말고 solution.py를 그대로 쓰게 해 달라고 요청',
-        result: 'Pyodide로 브라우저가 solution.py를 직접 불러와 실행 → 채점 코드와 웹 결과가 항상 같음',
-      },
-      {
-        title: '휴대폰에서 확인하다 찾은 문제',
-        ask: '폰으로 열어 보니 결과가 안 보이는 것 같아 고쳐 달라고 요청',
-        result: '"불러오는 중" 표시, 결과로 자동 스크롤, 오류 안내 추가',
-      },
-    ],
-    results: [
-      '샘플 검사 전부 통과, 휴대폰에서 확인표대로 동작',
-      'GitHub Pages로 배포해 지금도 열어 볼 수 있음',
-    ],
-    learned: '시험처럼 정답이 있는 문제일수록 "규칙을 한 곳에만 둔다"는 원칙이 실수를 크게 줄여 줬어요.',
   },
 
   {

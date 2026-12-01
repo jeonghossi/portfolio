@@ -159,20 +159,18 @@ const PROJECTS = [
 
   {
     id: 'exams',
-    title: '바이브코딩 실기 — 강의실 예약 · 도서관 대출',
+    title: '바이브코딩 실기 — 강의실 예약 시스템',
     emoji: '📝',
     date: '2026-10-27',
-    period: '2026.10.27 ~ 10.28',
+    period: '2026.10.27',
     categories: ['exam'],
     oneLine: '문제지의 규칙을 그대로 지키는 solution.py를 만들고, 그 파일을 휴대폰 웹에서 직접 돌려 보는 실기 시험',
     cover: 'images/room.png',
     images: [
       { src: 'images/room.png', caption: '강의실 예약 시스템 웹페이지' },
-      { src: 'images/library.png', caption: '도서관 대출 시스템 웹페이지' },
     ],
     links: [
       { label: '강의실 예약 열기', url: 'https://jeonghossi.github.io/room-booking-exam/', kind: 'demo' },
-      { label: '도서관 대출 열기', url: 'https://jeonghossi.github.io/library-loan-exam/', kind: 'demo' },
     ],
     tech: ['Python', 'Pyodide (브라우저에서 Python 실행)', 'GitHub Pages'],
     why: '중간고사 실기: 문제지(PROBLEM.md)를 읽고 클래스를 완성한 뒤 웹페이지로 배포해 링크를 제출하는 시험이었어요.',
@@ -192,12 +190,12 @@ const PROJECTS = [
       {
         title: '휴대폰에서 확인하다 찾은 문제',
         ask: '폰으로 열어 보니 결과가 안 보이는 것 같아 고쳐 달라고 요청',
-        result: '"불러오는 중" 표시, 결과로 자동 스크롤, 오류 안내 추가. 도서관은 대출 정지 기간 계산 버그도 수정',
+        result: '"불러오는 중" 표시, 결과로 자동 스크롤, 오류 안내 추가',
       },
     ],
     results: [
       '샘플 검사 전부 통과, 휴대폰에서 확인표대로 동작',
-      '두 시험 모두 GitHub Pages로 배포해 지금도 열어 볼 수 있음',
+      'GitHub Pages로 배포해 지금도 열어 볼 수 있음',
     ],
     learned: '시험처럼 정답이 있는 문제일수록 "규칙을 한 곳에만 둔다"는 원칙이 실수를 크게 줄여 줬어요.',
   },
